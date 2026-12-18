@@ -1,6 +1,6 @@
 # Samovy pohádky a písničky (SK: Samove rozprávky a pesničky)
 
-Lokální alfa kostra **0.1.0** — jen lokálně, žádný push/deploy/publikování.
+Alfa kostra **0.1.0** schválená Jiřím 18. 12. 2026, zdroj v tomto repu; žádný deploy ani publikování.
 Vlastní krátké pohádky a písničky CZ+SK a večerní režim pro děti 2–10 let.
 Návrh: `../projekty-se-samem-navrhy/03-SAMOVY-POHADKY-A-PISNICKY.md`
 a společné základy `00-SPOLECNE-ZAKLADY.md`.
