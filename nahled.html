@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Samovy pohádky a písničky — náhled 0.1.0</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#1d2a44;color:#2b3040}
+  .telefon{width:390px;max-width:100%;margin:0 auto;background:#fdf6e9;min-height:844px;padding:14px 16px 14px}
+  .hlavicka{display:flex;gap:12px;align-items:center}
+  .sam{width:56px;height:56px;border-radius:50%;background:#5b6fb5;display:flex;align-items:center;justify-content:center;flex:none}
+  h1{font-size:24px;line-height:1.15}
+  .podtitul{font-size:15px;color:#6b6f80;margin-top:3px}
+  .stitek{display:inline-block;background:#e3e8f7;color:#3c4a7a;font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;margin-top:6px}
+  h2{font-size:19px;margin:12px 0 6px}
+  .svet{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid #eee3cd;border-radius:18px;padding:8px 12px;margin-bottom:7px}
+  .ikona{width:42px;height:42px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+  .svet b{font-size:18px;display:block}
+  .svet span{font-size:15px;color:#6b6f80}
+  .pribeh{background:#2e3a5c;color:#f7efdd;border-radius:18px;padding:14px}
+  .pribeh b{font-size:19px;display:block;margin-bottom:6px}
+  .pribeh p{font-size:17px;line-height:1.45}
+  .vecer{display:flex;justify-content:space-between;align-items:center;background:#e3e8f7;border-radius:14px;padding:10px 12px;margin-top:8px;font-size:16px;font-weight:700;color:#3c4a7a}
+  .rodice{background:#fff;border:2px solid #eee3cd;border-radius:18px;padding:6px 12px}
+  .radek{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #f0e8d8;font-size:16px}
+  .radek:last-child{border-bottom:none}
+  .pin{font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;background:#fdeeda;color:#9c5a12;white-space:nowrap}
+  .bezpin{background:#dcefe2;color:#276749}
+  .paticka{font-size:13px;margin-top:8px;color:#8a8fa3;text-align:center}
+</style>
+</head>
+<body>
+<main class="telefon">
+  <header class="hlavicka">
+    <div class="sam" aria-hidden="true">
+      <svg width="44" height="44" viewBox="0 0 44 44"><path d="M30 6a15 15 0 1 0 8 24A17 17 0 0 1 30 6z" fill="#f6d365"/><circle cx="14" cy="12" r="2" fill="#fff"/><circle cx="10" cy="22" r="1.6" fill="#fff"/></svg>
+    </div>
+    <div>
+      <h1>Samovy pohádky a písničky</h1>
+      <p class="podtitul">Vlastní příběhy na dobrou noc · 2–10 let</p>
+      <span class="stitek">Alfa 0.1.0 · CZ + SK · jen vlastní texty</span>
+    </div>
+  </header>
+
+  <h2>Vyber si</h2>
+  <section aria-label="Moduly">
+    <div class="svet">
+      <div class="ikona" style="background:#e3e8f7"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M6 5h9v20H6zM15 5h9v20h-9z" fill="#5b6fb5"/><path d="M15 5v20" stroke="#fff" stroke-width="2"/></svg></div>
+      <div><b>Pohádky</b><span>Krátké vlastní příběhy</span></div>
+    </div>
+    <div class="svet">
+      <div class="ikona" style="background:#fdeeda"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M12 24V7l12-3v15" stroke="#b7791f" stroke-width="2.6" fill="none"/><circle cx="9" cy="24" r="4" fill="#b7791f"/><circle cx="21" cy="19" r="4" fill="#b7791f"/></svg></div>
+      <div><b>Písničky</b><span>Vlastní říkanky a písničky</span></div>
+    </div>
+    <div class="svet">
+      <div class="ikona" style="background:#dcefe2"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M21 4a11 11 0 1 0 5 17A12 12 0 0 1 21 4z" fill="#2f855a"/></svg></div>
+      <div><b>Večerní režim</b><span>Klidný rituál a časovač usínání</span></div>
+    </div>
+  </section>
+
+  <h2>Ukázka pohádky</h2>
+  <section class="pribeh" aria-label="Ukázka pohádky">
+    <b>Sam a lucernička</b>
+    <p>Sam našel na cestě malou lucerničku. Opatrně ji rozsvítil a světlo ukázalo cestu malému ježkovi domů pod keř.</p>
+    <div class="vecer"><span>Večerní režim</span><span>časovač 10 min</span></div>
+  </section>
+
+  <h2>Pro rodiče</h2>
+  <section class="rodice" aria-label="Rodičovská sekce">
+    <div class="radek"><span>Přehled a pokrok</span><span class="pin bezpin">bez PINu</span></div>
+    <div class="radek"><span>Účet rodiče (Synthesis ID)</span><span class="pin">připravujeme</span></div>
+    <div class="radek"><span>Nastavení a přístupnost</span><span class="pin bezpin">bez PINu</span></div>
+    <div class="radek"><span>Aktualizace a verze</span><span class="pin bezpin">bez PINu</span></div>
+    <div class="radek"><span>Soukromí, souhlasy a data</span><span class="pin">chráněno PINem</span></div>
+  </section>
+  <p class="paticka">Obsah odborně neověřený. Lokální náhled — nic není publikované ani nasazené.</p>
+</main>
+</body>
+</html>

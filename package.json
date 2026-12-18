@@ -1,0 +1,1 @@
+{"description":"Samovy pohádky a písničky — lokální alfa kostra (jen vlastní texty CZ+SK, večerní režim).","name":"samovy-pohadky-a-pisnicky","private":true,"scripts":{"test":"node --test testy/*.test.mjs"},"type":"module","version":"0.1.0"}
